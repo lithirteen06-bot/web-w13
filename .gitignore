@@ -1,0 +1,7 @@
+node_modules/
+dist/
+screenshots/
+*.docx
+*-now.txt
+build_report.py
+capture_w13.mjs
